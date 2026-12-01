@@ -1,0 +1,153 @@
+All flights: 336,776  Completed: 327,346  Late: 24.47%
+
+== Describe ==
+                  count     mean      std    min    25%     50%     75%     90%     95%     max  skew
+dep_delay_min  327346.0    12.56    40.07  -43.0   -5.0    -2.0    11.0    49.0    88.0  1301.0  4.82
+arr_delay_min  327346.0     6.90    44.63  -86.0  -17.0    -5.0    14.0    52.0    91.0  1272.0  3.72
+air_time_min   327346.0   150.69    93.69   20.0   82.0   129.0   192.0   319.0   339.0   695.0  1.07
+distance_km    327346.0  1687.19  1184.33  128.7  819.2  1429.1  2235.4  3936.5  3983.1  8019.4  1.11
+
+== Month ==
+       Flights  Late_pct  Mean_arr_delay  Median_arr_delay  P90_arr_delay
+month                                                                    
+1        26398     23.49            6.13              -3.0           44.0
+2        23611     23.78            5.61              -3.0           44.0
+3        27902     23.60            5.81              -6.0           51.0
+4        27564     28.75           11.18              -2.0           61.0
+5        28128     22.67            3.52              -8.0           49.0
+6        27075     31.52           16.48              -2.0           84.0
+7        28293     32.21           16.71              -2.0           85.0
+8        28756     24.60            6.04              -5.0           51.0
+9        27010     13.72           -4.02             -12.0           24.1
+10       28618     17.56           -0.17              -7.0           29.0
+11       26971     18.10            0.46              -6.0           30.0
+12       27020     33.55           14.87               2.0           64.0
+
+== Hour ==
+      Flights  Late_pct  Mean_arr_delay  Median_arr_delay  P90_arr_delay
+hour                                                                    
+5        1940     10.46           -4.80              -8.0           15.0
+6       25447     11.88           -3.38              -8.0           18.0
+7       22475     12.03           -5.30             -10.0           18.0
+8       26734     16.35           -1.11              -8.0           27.0
+9       19931     17.09           -1.45              -8.0           28.0
+10      16370     18.49            0.95              -7.0           32.0
+11      15689     18.53            1.48              -7.0           34.0
+12      17744     20.69            3.49              -5.0           38.0
+13      19457     23.67            6.54              -4.0           47.0
+14      21022     26.51            9.20              -4.0           57.0
+15      23082     30.30           12.32              -1.0           63.0
+16      22045     30.30           12.60              -2.0           71.0
+17      23667     33.46           16.04               0.0           81.0
+18      21072     33.49           14.79              -1.0           80.0
+19      20507     34.92           16.66               0.0           86.0
+20      16061     35.45           16.68               0.0           86.0
+21      10503     37.38           18.39               2.0           84.0
+22       2558     33.93           15.97               0.0           75.0
+23       1042     30.13           11.76               1.5           56.9
+
+== Weekday ==
+         Flights  Late_pct  Mean_arr_delay  Median_arr_delay  P90_arr_delay
+weekday                                                                    
+Mon        49301     26.12            9.65              -4.0           61.0
+Tue        49137     23.71            5.39              -5.0           48.0
+Wed        48632     24.42            7.05              -4.0           50.0
+Thu        48445     28.55           11.74              -2.0           64.0
+Fri        48531     26.84            9.07              -3.0           58.0
+Sat        37794     17.49           -1.45              -9.0           31.0
+Sun        45506     22.47            4.82              -6.0           47.0
+
+== Origin ==
+        Flights  Late_pct  Mean_arr_delay  Median_arr_delay  P90_arr_delay
+origin                                                                    
+EWR      117127     26.34            9.11              -4.0           58.0
+JFK      109079     23.70            5.55              -6.0           50.0
+LGA      101140     23.14            5.78              -5.0           47.0
+
+== Airline ==
+                             Flights  Late_pct  Mean_arr_delay  Median_arr_delay  P90_arr_delay
+airline_name                                                                                   
+AirTran Airways Corporation     3175     34.65           20.12               5.0           69.6
+Alaska Airlines Inc.             709     14.67           -9.93             -17.0           27.0
+American Airlines Inc.         31947     19.42            0.36              -9.0           38.0
+Delta Air Lines Inc.           47658     18.96            1.64              -8.0           37.0
+Endeavor Air Inc.              17294     25.57            7.38              -7.0           64.0
+Envoy Air                      25037     27.90           10.77              -1.0           57.0
+ExpressJet Airlines Inc.       51108     32.09           15.80              -1.0           77.0
+Frontier Airlines Inc.           681     38.77           21.92               6.0           76.0
+Hawaiian Airlines Inc.           342     12.87           -6.92             -13.0           19.9
+JetBlue Airways                54049     26.95            9.46              -3.0           56.0
+Mesa Airlines Inc.               544     32.90           15.56              -2.0           76.0
+SkyWest Airlines Inc.             29     24.14           11.93              -7.0           76.6
+Southwest Airlines Co.         12044     25.69            9.65              -3.0           54.0
+US Airways Inc.                19831     18.82            2.13              -6.0           31.0
+United Air Lines Inc.          57782     22.51            3.56              -6.0           43.0
+Virgin America                  5116     18.69            1.76              -9.0           40.0
+
+== Destination ==
+      Flights  Late_pct  Mean_arr_delay  Median_arr_delay  P90_arr_delay
+dest                                                                    
+ATL     16837     26.23           11.30              -1.0           52.0
+ORD     16566     23.98            5.88              -8.0           55.0
+LAX     16026     21.00            0.55              -7.0           38.0
+BOS     15022     19.01            2.91              -9.0           41.0
+MCO     13967     22.85            5.45              -5.0           44.0
+CLT     13674     24.18            7.36              -3.0           44.0
+SFO     13173     22.64            2.67              -8.0           48.0
+FLL     11897     26.90            8.08              -3.0           53.0
+MIA     11593     18.84            0.30              -9.0           36.0
+DCA      9111     25.46            9.07              -2.0           54.0
+DTW      9031     21.40            5.43              -7.0           49.0
+DFW      8388     19.97            0.32              -9.0           40.0
+RDU      7770     26.50           10.05              -3.0           58.0
+TPA      7390     24.57            7.41              -4.0           49.0
+DEN      7169     27.42            8.61              -2.0           54.0
+
+== Visibility ==
+                 Flights  Late_pct  Mean_arr_delay  Median_arr_delay  P90_arr_delay
+visibility_band                                                                    
+0-5                15301     44.75           28.68              10.0          101.0
+5-10               12564     34.79           17.87               1.0           84.0
+10-16              25152     30.88           15.93              -2.0           80.0
+16+               272802     22.24            4.32              -6.0           45.0
+
+== Precipitation ==
+               Flights  Late_pct  Mean_arr_delay  Median_arr_delay  P90_arr_delay
+rain                                                                             
+Dry             304877     22.79            5.05              -6.0           46.0
+Precipitation    20942     48.61           33.54              13.0          112.0
+
+== Correlation ==
+                dep_delay_min  arr_delay_min  air_time_min  distance_km  hour  temp_c  humid  wind_speed_kmh  precip  pressure  visibility_km
+dep_delay_min            1.00           0.63          0.08         0.08  0.23    0.05   0.09            0.06    0.12     -0.12          -0.08
+arr_delay_min            0.63           1.00         -0.02        -0.07  0.16   -0.02   0.11            0.07    0.15     -0.14          -0.12
+air_time_min             0.08          -0.02          1.00         0.98 -0.03   -0.05   0.04            0.02    0.02     -0.01          -0.03
+distance_km              0.08          -0.07          0.98         1.00 -0.03    0.00   0.04            0.01    0.01      0.00          -0.02
+hour                     0.23           0.16         -0.03        -0.03  1.00    0.08  -0.17            0.13    0.01     -0.07           0.09
+temp_c                   0.05          -0.02         -0.05         0.00  0.08    1.00   0.05           -0.12   -0.06     -0.23           0.05
+humid                    0.09           0.11          0.04         0.04 -0.17    0.05   1.00           -0.22    0.37     -0.17          -0.56
+wind_speed_kmh           0.06           0.07          0.02         0.01  0.13   -0.12  -0.22            1.00    0.04     -0.21           0.13
+precip                   0.12           0.15          0.02         0.01  0.01   -0.06   0.37            0.04    1.00     -0.11          -0.47
+pressure                -0.12          -0.14         -0.01         0.00 -0.07   -0.23  -0.17           -0.21   -0.11      1.00           0.14
+visibility_km           -0.08          -0.12         -0.03        -0.02  0.09    0.05  -0.56            0.13   -0.47      0.14           1.00
+
+== No departure % by month ==
+month
+1     1.93
+2     5.05
+3     2.99
+4     2.36
+5     1.96
+6     3.57
+7     3.19
+8     1.66
+9     1.64
+10    0.82
+11    0.85
+12    3.64
+
+Pearson dep vs arr delay: 0.915
+Pearson distance vs air time: 0.991
+Worst 10% of flights share of late minutes: 67.9%
+Late arrival % when departure 15+ min late: 79.9
+Late arrival % when departed on time or early: 6.2

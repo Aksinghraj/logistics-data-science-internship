@@ -22,3 +22,18 @@ python 2_clean_data.py
 nycflights13 (CC0), CSV copies from
 [byuidatascience/data4python4ds](https://github.com/byuidatascience/data4python4ds).
 Raw files are downloaded by the first script and are not stored here.
+
+## Week 2: Exploratory Data Analysis and Visualization
+| File | Description |
+|---|---|
+| `3_eda.py` | Analysis with pandas, Matplotlib and Seaborn |
+| `eda_tables.xlsx`, `eda_summary.txt` | Summary tables and results |
+| `eda_*.png` | Ten charts |
+| `Ankit_Singh_Logistics_Week2_Report.docx` | Report |
+
+Run (uses `flights_clean.csv.gz` from Week 1):
+```bash
+python 3_eda.py
+```
+
+![Late arrivals by hour](eda_2_hour.png)
