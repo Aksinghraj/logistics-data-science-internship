@@ -1,0 +1,75 @@
+Daily rows: 1095  Used: 1011  Train: 735 (2013-01-29 to 2013-09-30)  Test: 276 (2013-10-01 to 2013-12-31)
+
+DEMAND BY AIRPORT
+        count    mean    std    min    25%    50%    75%    max
+origin                                                         
+EWR     365.0  331.05  38.41  216.0  323.0  344.0  357.0  377.0
+JFK     365.0  304.87  15.49  226.0  295.0  306.0  315.0  332.0
+LGA     365.0  286.75  45.70  171.0  274.0  304.0  314.0  346.0
+
+WEEKDAY AVERAGE (0=Monday)
+origin     EWR    JFK    LGA
+weekday                     
+0        352.5  309.7  312.6
+1        344.2  302.2  304.9
+2        349.6  304.6  308.4
+3        349.4  309.4  307.0
+4        348.9  311.1  307.5
+5        256.7  290.2  197.8
+6        315.9  307.0  268.6
+
+CROSS-VALIDATION
+                            Model  CV_MAE                                                      Settings
+             Last week (baseline)   7.702                                                             -
+4-week weekday average (baseline)   9.819                                                             -
+                 Ridge regression   9.254                                                 {'alpha': 10}
+                    Decision tree  10.284                      {'max_depth': 3, 'min_samples_leaf': 15}
+                    Random forest   8.952 {'max_depth': 10, 'min_samples_leaf': 3, 'n_estimators': 300}
+                Gradient boosting   9.140   {'learning_rate': 0.1, 'max_depth': 3, 'n_estimators': 300}
+
+Selected model: Random forest
+
+TEST RESULTS
+                                      MAE    RMSE  MAPE_pct   Bias     R2
+Last week (baseline)               12.975  30.677     4.868  1.641  0.451
+4-week weekday average (baseline)  12.846  25.944     4.844  2.270  0.608
+Ridge regression                   13.464  23.295     4.915  0.258  0.684
+Decision tree                      13.977  23.326     5.062  0.972  0.683
+Random forest                      13.365  23.227     4.930  2.557  0.685
+Gradient boosting                  13.441  22.969     4.945  3.714  0.692
+
+BY AIRPORT
+        demand  abs_error  baseline_abs_error
+origin                                       
+EWR     323.18      15.64               15.01
+JFK     293.47      10.55                8.83
+LGA     299.57      13.90               15.09
+
+BY DAY TYPE
+              abs_error  baseline_abs_error  rows
+day_type                                         
+Holiday date      51.22               55.24    21
+Other date        10.25                9.49   255
+
+LARGEST ERRORS
+origin       date  demand  forecast  abs_error
+   LGA 2013-11-29     190     311.7      121.7
+   LGA 2013-11-28     180     296.0      116.0
+   EWR 2013-11-29     216     325.5      109.5
+   EWR 2013-12-25     234     328.3       94.3
+   LGA 2013-12-25     210     304.3       94.3
+   LGA 2013-12-24     224     311.7       87.7
+   EWR 2013-11-28     228     307.1       79.1
+   EWR 2013-11-30     311     233.7       77.3
+
+IMPORTANCE
+lag_7                2.287
+lag_28               1.952
+days_to_holiday      1.100
+lag_21               0.752
+lag_14               0.542
+same_weekday_mean    0.325
+recent_week_mean     0.188
+origin               0.157
+is_holiday           0.124
+weekday              0.003

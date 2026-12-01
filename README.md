@@ -37,3 +37,23 @@ python 3_eda.py
 ```
 
 ![Late arrivals by hour](eda_2_hour.png)
+
+## Week 3: Demand Forecasting
+Forecasts daily scheduled flights (a demand proxy) 7 days ahead.
+Machine learning lowered RMSE but did not beat the last-week baseline on mean absolute error.
+
+| File | Description |
+|---|---|
+| `4_forecast.py` | Features, models, validation and charts |
+| `daily_demand.csv` | Daily demand by airport |
+| `forecast_predictions.csv`, `forecast_results.txt` | Results |
+| `demand_model.joblib` | Saved random forest model |
+| `fc_*.png` | Charts |
+| `Ankit_Singh_Logistics_Week3_Report.docx` | Report |
+
+Run (uses `flights_clean.csv.gz` from Week 1):
+```bash
+python 4_forecast.py
+```
+
+![Actual and forecast](fc_3_actual_vs_forecast.png)
