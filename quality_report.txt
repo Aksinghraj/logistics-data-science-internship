@@ -1,0 +1,84 @@
+RAW SHAPES
+flights: (336776, 19)
+weather: (26115, 15)
+airports: (1458, 8)
+airlines: (16, 2)
+
+CLEAN SHAPE: (336776, 29)
+
+QUALITY LOG
+flights.carrier codes needing correction: 0
+flights.tailnum codes needing correction: 0
+flights.origin codes needing correction: 0
+flights.dest codes needing correction: 0
+weather.origin codes needing correction: 0
+Exact duplicate flight rows: 0
+Duplicate flights by business key: 0
+Departure time recorded as 2400: 29
+Arrival time recorded as 2400: 150
+Departure time and delay disagree: 0
+Departures that moved to a different date: 1,236
+Status 'Completed': 327,346
+Status 'No departure recorded': 8,255
+Status 'Departed, no arrival delay recorded': 1,175
+Missing tail number set to UNKNOWN: 2,512
+Departure delays over 3 hours (kept and flagged): 3,893
+Implausible average speed (outside 100-700 mph): 9
+Weather: impossible wind speed set to blank: 1
+Weather: repeated local hour (clocks moved back): 3
+Weather temp: missing / filled from neighbouring readings: 1 / 1
+Weather humid: missing / filled from neighbouring readings: 1 / 1
+Weather wind_speed: missing / filled from neighbouring readings: 5 / 5
+Weather pressure: missing / filled from neighbouring readings: 2,729 / 1,876
+Weather wind_gust blank (left blank): 20,778
+Flights whose destination is absent from the airport table: 7,602
+  codes: BQN, PSE, SJU, STT
+Flights without matching weather: 1,556
+
+VALIDATION
+PASS - Flight key is unique
+PASS - Origins are EWR, JFK, LGA
+PASS - All scheduled departures are in 2013
+PASS - Distances are positive
+PASS - Completed flights have delay and air time
+PASS - Every airline code has a name
+PASS - Wind speed is plausible
+
+ON-TIME OUTCOMES (completed flights)
+Completed: 327,346   Arrived 15+ min late: 24.47%
+Median arrival delay: -5.0 min   Mean: 6.90 min
+
+BY AIRLINE
+                             Flights  Late_pct  Median_arr_delay
+airline_name                                                    
+Frontier Airlines Inc.           681      38.8               6.0
+AirTran Airways Corporation     3175      34.6               5.0
+Mesa Airlines Inc.               544      32.9              -2.0
+ExpressJet Airlines Inc.       51108      32.1              -1.0
+Envoy Air                      25037      27.9              -1.0
+JetBlue Airways                54049      27.0              -3.0
+Southwest Airlines Co.         12044      25.7              -3.0
+Endeavor Air Inc.              17294      25.6              -7.0
+SkyWest Airlines Inc.             29      24.1              -7.0
+United Air Lines Inc.          57782      22.5              -6.0
+American Airlines Inc.         31947      19.4              -9.0
+Delta Air Lines Inc.           47658      19.0              -8.0
+US Airways Inc.                19831      18.8              -6.0
+Virgin America                  5116      18.7              -9.0
+Alaska Airlines Inc.             709      14.7             -17.0
+Hawaiian Airlines Inc.           342      12.9             -13.0
+
+BY ORIGIN
+        Scheduled  No_departure  Mean_dep_delay
+origin                                         
+EWR        120835          3239           15.11
+JFK        111279          1863           12.11
+LGA        104662          3153           10.35
+
+DAYS WITH MOST FLIGHTS WITHOUT A DEPARTURE
+sched_departure
+2013-02-08    472
+2013-02-09    393
+2013-05-23    221
+2013-12-10    204
+2013-09-12    192
