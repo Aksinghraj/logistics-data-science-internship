@@ -57,3 +57,19 @@ python 4_forecast.py
 ```
 
 ![Actual and forecast](fc_3_actual_vs_forecast.png)
+
+## Week 4: Supply Chain Network Optimization
+Hypothetical Rajasthan distribution network (assumed demand and costs), solved as a mixed-integer linear programme with `scipy.optimize.milp`.
+
+| File | Description |
+|---|---|
+| `5_optimize_network.py` | Model, scenarios and charts |
+| `optimization_results.txt`, `optimization_results.xlsx` | Results |
+| `opt_*.png` | Charts |
+| `Ankit_Singh_Logistics_Week4_Report.docx` | Report |
+
+```bash
+python 5_optimize_network.py
+```
+
+![Optimized network](opt_1_base_network.png)

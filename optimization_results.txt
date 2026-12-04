@@ -1,0 +1,70 @@
+Total base demand: 1870  Plant capacity: 2300
+
+SCENARIOS
+                           Fixed         Inbound        Outbound Handling  Operating_cost Unmet Cost_per_pallet Avg_hours  Max_hours                                            Open
+Optimized base case      1440000  1787189.053625   858184.393841  74800.0  4160173.447466   0.0     2224.691683  3.639008   9.028964         Jaipur, Jodhpur, Kota, Bikaner, Udaipur
+All six warehouses open  1700000  1760408.843674   697952.412594  74800.0  4233161.256268   0.0     2263.722597  3.332988   9.028964  Jaipur, Ajmer, Jodhpur, Kota, Bikaner, Udaipur
+Single sourcing          1440000  1787189.053625   858184.393841  74800.0  4160173.447466   0.0     2224.691683  3.639008   9.028964         Jaipur, Jodhpur, Kota, Bikaner, Udaipur
+Delivery limit 8 hours   1440000  1635108.116067   681054.489901  71200.0  3827362.605967  90.0     2150.203711  3.366482   7.584223         Jaipur, Jodhpur, Kota, Bikaner, Udaipur
+Delivery limit 16 hours  1230000  1634633.516742  1211769.641821  74800.0  4151203.158564   0.0     2219.894737  4.314304  14.393613                  Jaipur, Jodhpur, Kota, Udaipur
+Demand +20%              1440000  2166438.215885   1029821.27261  89760.0  4726019.488495   0.0     2106.069291  3.639008   9.028964         Jaipur, Jodhpur, Kota, Bikaner, Udaipur
+Transport cost +25%      1440000  2233986.317031  1072730.492302  74800.0  4821516.809333   0.0     2578.351235  3.639008   9.028964         Jaipur, Jodhpur, Kota, Bikaner, Udaipur
+Jaipur warehouse closed  1250000   2140442.30726  1447854.980322  74800.0  4913097.287582   0.0     2627.324753  4.765193  11.089711          Ajmer, Jodhpur, Kota, Bikaner, Udaipur
+
+BASE DELIVERIES
+Warehouse       Customer  Pallets    Km  Hours
+   Jaipur         Jaipur    420.0   0.0    2.0
+   Jaipur          Alwar    130.0 142.2    5.6
+   Jaipur          Sikar    110.0 131.2    5.3
+   Jaipur          Ajmer    140.0 162.7    6.1
+   Jaipur      Bharatpur     90.0 223.4    7.6
+  Jodhpur        Jodhpur    240.0   0.0    2.0
+  Jodhpur           Pali     70.0  78.3    4.0
+     Kota           Kota    190.0   0.0    2.0
+     Kota       Bhilwara    100.0 160.1    6.0
+  Bikaner        Bikaner    120.0   0.0    2.0
+  Bikaner Sri Ganganagar     90.0 281.2    9.0
+  Udaipur        Udaipur    170.0   0.0    2.0
+
+BASE INBOUND
+   Plant Warehouse  Pallets    Km
+ Bhiwadi    Jaipur    890.0 232.6
+Bhilwara   Jodhpur    310.0 247.0
+Bhilwara      Kota    290.0 160.1
+Bhilwara   Bikaner    210.0 422.4
+Bhilwara   Udaipur    170.0 165.1
+
+CLOSED JAIPUR DELIVERIES
+Warehouse       Customer  Pallets    Km  Hours
+    Ajmer         Jaipur    420.0 162.7    6.1
+    Ajmer          Alwar    130.0 301.6    9.5
+    Ajmer          Sikar    110.0 179.6    6.5
+    Ajmer          Ajmer    140.0   0.0    2.0
+  Jodhpur        Jodhpur    240.0   0.0    2.0
+  Jodhpur           Pali     70.0  78.3    4.0
+     Kota           Kota    190.0   0.0    2.0
+     Kota      Bharatpur     90.0 363.6   11.1
+     Kota       Bhilwara    100.0 160.1    6.0
+  Bikaner        Bikaner    120.0   0.0    2.0
+  Bikaner Sri Ganganagar     90.0 281.2    9.0
+  Udaipur        Udaipur    170.0   0.0    2.0
+
+TRADE-OFF
+ Limit_hours   Fixed      Inbound     Outbound  Handling  Operating_cost  Unmet  Cost_per_pallet  Avg_hours  Max_hours                                    Open
+           7 1440000 1.551363e+06 5.403321e+05   67600.0    3.599295e+06  180.0      2129.760502   3.141868   6.068506 Jaipur, Jodhpur, Kota, Bikaner, Udaipur
+           8 1440000 1.635108e+06 6.810545e+05   71200.0    3.827363e+06   90.0      2150.203711   3.366482   7.584223 Jaipur, Jodhpur, Kota, Bikaner, Udaipur
+           9 1230000 1.550889e+06 8.994506e+05   71200.0    3.751539e+06   90.0      2107.606286   3.804676   8.499884          Jaipur, Jodhpur, Kota, Udaipur
+          10 1440000 1.787189e+06 8.581844e+05   74800.0    4.160173e+06    0.0      2224.691683   3.639008   9.028964 Jaipur, Jodhpur, Kota, Bikaner, Udaipur
+          11 1440000 1.787189e+06 8.581844e+05   74800.0    4.160173e+06    0.0      2224.691683   3.639008   9.028964 Jaipur, Jodhpur, Kota, Bikaner, Udaipur
+          12 1440000 1.787189e+06 8.581844e+05   74800.0    4.160173e+06    0.0      2224.691683   3.639008   9.028964 Jaipur, Jodhpur, Kota, Bikaner, Udaipur
+          14 1440000 1.787189e+06 8.581844e+05   74800.0    4.160173e+06    0.0      2224.691683   3.639008   9.028964 Jaipur, Jodhpur, Kota, Bikaner, Udaipur
+          16 1230000 1.634634e+06 1.211770e+06   74800.0    4.151203e+06    0.0      2219.894737   4.314304  14.393613          Jaipur, Jodhpur, Kota, Udaipur
+          18 1230000 1.634634e+06 1.211770e+06   74800.0    4.151203e+06    0.0      2219.894737   4.314304  14.393613          Jaipur, Jodhpur, Kota, Udaipur
+
+SENSITIVITY
+ Fixed_cost_factor                                           Open  Operating_cost
+              0.50 Jaipur, Ajmer, Jodhpur, Kota, Bikaner, Udaipur    3.383161e+06
+              0.75        Jaipur, Jodhpur, Kota, Bikaner, Udaipur    3.800173e+06
+              1.00        Jaipur, Jodhpur, Kota, Bikaner, Udaipur    4.160173e+06
+              1.25        Jaipur, Jodhpur, Kota, Bikaner, Udaipur    4.520173e+06
+              1.50                 Jaipur, Kota, Bikaner, Udaipur    4.823713e+06
